@@ -7,6 +7,7 @@ import Register from "../pages/Register";
 import Loading from "../components/Loading";
 import Details from "../pages/Details";
 import AllProducts from "../pages/AllProducts";
+import ErrorPage from "../pages/ErrorPage";
 
 export const router = createBrowserRouter([
     {
@@ -49,6 +50,6 @@ export const router = createBrowserRouter([
     },
     {
         path: '/*',
-        element: <h2>error 404</h2>
+        element: <ErrorPage></ErrorPage>
     }
 ])

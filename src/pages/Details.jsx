@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { Link, useLoaderData, useParams } from 'react-router';
 import MyContainer from '../components/MyContainer';
 import noProduct from '../assets/toyNotFound.jpg'
+import { toast } from 'react-toastify';
 
 const Details = () => {
 
@@ -17,9 +18,16 @@ const Details = () => {
         // console.log(filteredToys)
         setToyDetails(filteredToy);
 
-    }, [toys, id])
+    }, [toys, id]);
 
-    console.log(toyDetails)
+    
+    const handleTry = (e) => {
+        e.preventDefault()
+        const name = e.target.name.value;
+        const email = e.target.email.value;
+        console.log(name);
+        toast(`Order Successful! Name: ${name} Email: ${email}`);
+    }
 
     if (!toyDetails) {
         return (
@@ -71,11 +79,21 @@ const Details = () => {
                             <div className="badge bg-[#FF7601] rounded-2xl text-xs text-white"> {toyDetails.subCategory}</div>
 
 
-                            <div className='py-5'>
+                            <div className='pt-5'>
                                 <h2 className='text-xl font-bold'>Description</h2>
                                 <p className='my-2 text-gray-500 text-justify'> {toyDetails.description} </p>
                             </div>
-                            {/* <button  className={`btn btn-primary hover:bg-[#FF8811] hover:border-[#FF8811]`}></button> */}
+
+                            <div className='py-2'>
+                                <h2 className='text-base font-bold mb-1'>Try Now</h2>
+                                <div>
+                                    <form onSubmit={handleTry} className='flex flex-col md:flex-row gap-3'>
+                                        <input type="text" className='input' placeholder='Name' name="name" id="" />
+                                        <input type="email" className='input' placeholder='Email' name="email" id="" />
+                                        <button  className={`btn btn-primary hover:bg-[#FF8811] hover:border-[#FF8811]`}>Try Now</button>
+                                    </form>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
