@@ -15,8 +15,8 @@
   --color-gray-200: #403F3F;
 }
 
-/* aside .left-aside .category-holder a.active{
+header ul li a.active{
   @apply bg-[#E7E7E7] text-black
-} */
+}
 
 /* #00809D, #FCECDD , #FF7601 , #F3A26D */

@@ -6,9 +6,9 @@ import { NavLink } from 'react-router';
 const Navbar = () => {
 
     const navItems = <>
-                        <li><NavLink>Home</NavLink></li>                        
-                        <li><NavLink>My Profile</NavLink></li>
-                        <li><NavLink>All Products</NavLink></li>
+                        <li><NavLink to='/'>Home</NavLink></li>                        
+                        <li><NavLink to='/profile'>My Profile</NavLink></li>
+                        <li><NavLink to='/allproducts'>All Products</NavLink></li>
                     </>
 
     return (
