@@ -1,7 +1,7 @@
 [
   {
     "toyId": 1,
-    "toyName": "Classic Brick Set (484pcs)",
+    "toyName": "Classic Brick Set",
     "sellerName": "ToyTopia Local",
     "sellerEmail": "contact@toytopia.com",
     "price": 49.99,
@@ -14,7 +14,7 @@
   },
   {
     "toyId": 2,
-    "toyName": "Dynamic Superhero Figure",
+    "toyName": "Superhero Figure",
     "sellerName": "Jamalpur Joy Toys",
     "sellerEmail": "hello@joytoys.bd",
     "price": 19.99,
@@ -23,11 +23,11 @@
     "description": "A 12-inch articulated superhero action figure with realistic details and 10 points of articulation.",
     "pictureURL": "https://i.ibb.co.com/gLwQPnKn/Dynamic-Superhero-Figure.jpg",
     "subCategory": "Action Figures",
-    "isPopular": false
+    "isPopular": true
   },
   {
     "toyId": 3,
-    "toyName": "City Style Barbie Doll",
+    "toyName": "City Barbie Doll",
     "sellerName": "Playful Minds",
     "sellerEmail": "support@playfulminds.shop",
     "price": 29.99,
@@ -36,7 +36,7 @@
     "description": "A classic Barbie doll dressed in a stylish city outfit, complete with handbag and shoe accessories.",
     "pictureURL": "https://i.ibb.co.com/6J0CLqj0/City-Style-Fashion-Doll.jpg",
     "subCategory": "Dolls",
-    "isPopular": true
+    "isPopular": false
   },
   {
     "toyId": 4,
@@ -49,11 +49,11 @@
     "description": "A classic wooden train set with tracks, magnetic trains, a bridge, and village accessories.",
     "pictureURL": "https://i.ibb.co.com/rRBzp4dy/Train-Set.jpg",
     "subCategory": "Vehicles",
-    "isPopular": false
+    "isPopular": true
   },
   {
     "toyId": 5,
-    "toyName": "Turbo Racer R/C Car",
+    "toyName": "Racer R/C Car",
     "sellerName": "ToyTopia Local",
     "sellerEmail": "contact@toytopia.com",
     "price": 44.99,
@@ -66,7 +66,7 @@
   },
   {
     "toyId": 6,
-    "toyName": "World Map Jigsaw (500pc)",
+    "toyName": "World Map Jigsaw",
     "sellerName": "Jamalpur Joy Toys",
     "sellerEmail": "hello@joytoys.bd",
     "price": 24.99,
@@ -75,11 +75,11 @@
     "description": "A 500-piece puzzle featuring a colorful and educational illustrated world map. Great for families.",
     "pictureURL": "https://i.ibb.co.com/Kpv3B6mM/World-Map-Jigsaw-500pc.jpg",
     "subCategory": "Puzzles",
-    "isPopular": false
+    "isPopular": true
   },
   {
     "toyId": 7,
-    "toyName": "My First Toy Keyboard",
+    "toyName": "My Toy Keyboard",
     "sellerName": "Playful Minds",
     "sellerEmail": "support@playfulminds.shop",
     "price": 34.99,
@@ -92,7 +92,7 @@
   },
   {
     "toyId": 8,
-    "toyName": "Kids Adventure Binoculars",
+    "toyName": "Kids Binoculars",
     "sellerName": "Kids Dreamland",
     "sellerEmail": "sales@kidsdreamland.com",
     "price": 19.99,
@@ -105,7 +105,7 @@
   },
   {
     "toyId": 9,
-    "toyName": "Electric Ride-On Toy Bike",
+    "toyName": "Electric Ride-On Bike",
     "sellerName": "ToyTopia Local",
     "sellerEmail": "contact@toytopia.com",
     "price": 129.99,
@@ -118,7 +118,7 @@
   },
   {
     "toyId": 10,
-    "toyName": "LCD Writing Tablet (8.5 inch)",
+    "toyName": "LCD Writing Tablet",
     "sellerName": "Jamalpur Joy Toys",
     "sellerEmail": "hello@joytoys.bd",
     "price": 15.99,
@@ -144,7 +144,7 @@
   },
   {
     "toyId": 12,
-    "toyName": "Handheld Video Game Console",
+    "toyName": "Video Game Console",
     "sellerName": "Kids Dreamland",
     "sellerEmail": "sales@kidsdreamland.com",
     "price": 39.99,
@@ -170,7 +170,7 @@
   },
   {
     "toyId": 14,
-    "toyName": "Classic Flying Disc (Frisbee)",
+    "toyName": "Classic Frisbee",
     "sellerName": "Jamalpur Joy Toys",
     "sellerEmail": "hello@joytoys.bd",
     "price": 9.99,
@@ -196,7 +196,7 @@
   },
   {
     "toyId": 16,
-    "toyName": "Superhero Cape & Mask Set",
+    "toyName": "Superhero Costume",
     "sellerName": "Kids Dreamland",
     "sellerEmail": "sales@kidsdreamland.com",
     "price": 24.99,
@@ -209,7 +209,7 @@
   },
   {
     "toyId": 17,
-    "toyName": "Princess Castle Play Tent",
+    "toyName": "Princess Castle Tent",
     "sellerName": "ToyTopia Local",
     "sellerEmail": "contact@toytopia.com",
     "price": 39.99,

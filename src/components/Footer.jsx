@@ -1,5 +1,5 @@
 import React from 'react';
-import navLogo from '/logo.png'
+import navLogo from '../assets/logo.png'
 import { FaSquareFacebook, FaSquarePinterest, FaSquareXTwitter } from 'react-icons/fa6';
 import { FaYoutubeSquare } from 'react-icons/fa';
 

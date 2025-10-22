@@ -4,6 +4,9 @@ import Home from "../pages/Home";
 import Login from "../pages/Login";
 import AuthLayout from "../layouts/AuthLayout";
 import Register from "../pages/Register";
+import Loading from "../components/Loading";
+import Details from "../pages/Details";
+import AllProducts from "../pages/AllProducts";
 
 export const router = createBrowserRouter([
     {
@@ -12,7 +15,21 @@ export const router = createBrowserRouter([
         children: [
             {
                 index: true,
-                Component: Home
+                Component: Home,
+                loader: () => fetch('../data.json'),
+                hydrateFallbackElement: <Loading></Loading>
+            },
+            {
+                path: '/allproducts',
+                element: <AllProducts></AllProducts>,
+                loader: () => fetch('../data.json'),
+                hydrateFallbackElement: <Loading></Loading>
+            },
+            {
+                path: '/details/:id',
+                element: <Details></Details>,
+                loader: () => fetch('../data.json'),
+                hydrateFallbackElement: <Loading></Loading>
             }
         ]
     },

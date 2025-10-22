@@ -1,7 +1,7 @@
 import React from 'react';
-import navLogo from '/logo.png'
-import userIcon from '/usericon.png'
-import { NavLink } from 'react-router';
+import navLogo from '../assets/logo.png'
+import userIcon from '../assets/usericon.png'
+import { Link, NavLink } from 'react-router';
 
 const Navbar = () => {
 
@@ -23,7 +23,7 @@ const Navbar = () => {
                             { navItems }
                         </ul>
                     </div>
-                    <a className=""><img className='w-20 md:w-25' src={navLogo} alt="" /></a>
+                    <Link to='/' className=""><img className='w-20 md:w-25' src={navLogo} alt="" /></Link>
                 </div>
                 <div className="navbar-center hidden lg:flex">
                     <ul className="menu menu-horizontal px-1">

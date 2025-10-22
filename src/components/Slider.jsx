@@ -4,9 +4,9 @@ import { Navigation, Pagination, Autoplay } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
-import puzzle from '/puzzle.jpg'
-import friends from '/friends.jpg'
-import train from '/train.jpg'
+import puzzle from '../assets/puzzle.jpg'
+import friends from '../assets/friends.jpg'
+import train from '../assets/train.jpg'
 
 const Slider = () => {
     return (
