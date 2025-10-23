@@ -5,6 +5,7 @@ import { AuthContext } from '../provider/AuthContext';
 import { IoEyeOutline } from 'react-icons/io5';
 import { LuEyeClosed } from 'react-icons/lu';
 import { toast } from 'react-toastify';
+import { Title } from 'react-head';
 
 const Login = () => {
 
@@ -47,6 +48,7 @@ const Login = () => {
     return (
 
         <div className="hero py-5">
+            <Title>{`ToyTopia | Login`}</Title>
             <div className="hero-content flex-col min-w-[360px]">
                 <div className="text-center lg:text-left">
                     <h1 className="text-4xl font-bold">Login now!</h1>

@@ -3,6 +3,7 @@ import { Link, useLoaderData, useParams } from 'react-router';
 import MyContainer from '../components/MyContainer';
 import noProduct from '../assets/toyNotFound.jpg'
 import { toast } from 'react-toastify';
+import { Title, Meta } from 'react-head';
 
 const Details = () => {
 
@@ -44,6 +45,7 @@ const Details = () => {
 
     return (
         <div className='bg-[#fff5ec] py-10'>
+            <Title>{`ToyTopia | ${toyDetails.toyName}`}</Title>
             <MyContainer>
                 <div className="hero py-5 w-[92%] mx-auto">
                     <div className="hero-content flex-col lg:flex-row gap-10 w-full">

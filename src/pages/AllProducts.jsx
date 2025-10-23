@@ -2,6 +2,7 @@ import React from 'react';
 import { useLoaderData } from 'react-router';
 import Card from '../components/Card';
 import MyContainer from '../components/MyContainer';
+import { Title } from 'react-head';
 
 const AllProducts = () => {
 
@@ -10,6 +11,7 @@ const AllProducts = () => {
 
     return (
         <div className='bg-[#fff5ec] py-20'>
+            <Title>{`ToyTopia | All Toys`}</Title>
             <MyContainer>
                 <h2 className='text-2xl text-center text-[#00809D] font-bold mb-5'>All Products</h2>
 

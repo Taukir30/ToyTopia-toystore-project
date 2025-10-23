@@ -5,6 +5,7 @@ import { LuEyeClosed } from 'react-icons/lu';
 import { Link, useNavigate } from 'react-router';
 import { AuthContext } from '../provider/AuthContext';
 import { toast } from 'react-toastify';
+import { Title } from 'react-head';
 
 const Register = () => {
 
@@ -62,6 +63,7 @@ const Register = () => {
 
     return (
         <div className="hero py-5">
+            <Title>{`ToyTopia | Register`}</Title>
             <div className="hero-content flex-col min-w-[360px]">
                 <div className="text-center lg:text-left my-5">
                     <h1 className="text-4xl font-bold">Register New Account</h1>
