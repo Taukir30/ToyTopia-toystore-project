@@ -32,7 +32,7 @@ const Navbar = () => {
                 </div>
                 <div className="navbar-end gap-3">
                     <img className='w-10' src={userIcon} alt="" />
-                    <a className="btn">Logout</a>
+                    <Link to='/auth/login' className="btn">Login</Link>
                 </div>
             </div>
         </div>
