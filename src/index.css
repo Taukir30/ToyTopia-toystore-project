@@ -23,4 +23,7 @@ header ul li a.active{
 body, .popins{
   font-family: "Poppins", sans-serif;
 }
+body{
+  background-color: #fff5ec;
+}
 /* #00809D, #FCECDD , #FF7601 , #F3A26D */

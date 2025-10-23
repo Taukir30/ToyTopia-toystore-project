@@ -8,6 +8,7 @@ import Loading from "../components/Loading";
 import Details from "../pages/Details";
 import AllProducts from "../pages/AllProducts";
 import ErrorPage from "../pages/ErrorPage";
+import PrivateRoute from "../components/PrivateRoute";
 
 export const router = createBrowserRouter([
     {
@@ -28,7 +29,9 @@ export const router = createBrowserRouter([
             },
             {
                 path: '/details/:id',
-                element: <Details></Details>,
+                element: <PrivateRoute>
+                            <Details></Details>
+                        </PrivateRoute>,
                 loader: () => fetch('../data.json'),
                 hydrateFallbackElement: <Loading></Loading>
             },

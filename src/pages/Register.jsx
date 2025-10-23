@@ -2,16 +2,24 @@ import React, { use, useState } from 'react';
 import { FcGoogle } from 'react-icons/fc';
 import { IoEyeOutline } from 'react-icons/io5';
 import { LuEyeClosed } from 'react-icons/lu';
-import { Link } from 'react-router';
+import { Link, useNavigate } from 'react-router';
 import { AuthContext } from '../provider/AuthContext';
 import { toast } from 'react-toastify';
 
 const Register = () => {
 
-    const { createUser, setUser, user } = use(AuthContext);
+    const { createUser, setUser, updateUser } = use(AuthContext);
 
     const [passToggle, setPassToggle] = useState(false);
     const [error, setError] = useState('');
+
+    const navigate = useNavigate();
+
+    //password toggle function
+    const handleToggle = (e) => {
+        e.preventDefault();
+        setPassToggle(!passToggle);
+    }
 
     const handleRegistration = (e) => {
         e.preventDefault()
@@ -37,7 +45,14 @@ const Register = () => {
                 console.log(result.user);
                 setUser(result.user);
                 form.reset()
-                toast('Registered Successfully !')
+                toast('Registered Successfully !');
+
+                //update username and photo
+                const userProfile = {displayName:name, photoURL:photoUrl};
+
+                updateUser(result.user, userProfile).then().catch();
+
+                navigate("/auth/login");
             })
             .catch(error => {
                 console.log(error);
@@ -69,7 +84,7 @@ const Register = () => {
                                     <label className="label">Password</label>
                                     <input type={passToggle ? "text" : "password"} required name='password' className="input" placeholder="Password" />
                                     {/* toggle button */}
-                                    <button onClick={() => setPassToggle(!passToggle)} className='absolute top-8 right-6'>{passToggle ? <IoEyeOutline size={15} /> : <LuEyeClosed />}</button>      
+                                    <button onClick={handleToggle} className='absolute top-8 right-6'>{passToggle ? <IoEyeOutline size={15} /> : <LuEyeClosed />}</button>      
                                 </div>
 
                                 <button className="btn btn-neutral mt-4">Register</button>
