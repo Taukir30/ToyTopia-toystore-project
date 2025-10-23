@@ -49,7 +49,7 @@ const Navbar = () => {
                     {
                         user && <div className='relative group inline-block'>
                             <img className='w-10 h-10 rounded-4xl border-2 border-[#FF7601]' src={user?.photoURL} alt="user" />
-                            <span className='text-xs absolute left-1/2 -bottom-7 -translate-x-1/2 bg-black text-white px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition-opacity duration-300'>{user?.displayName}</span>
+                            <span className='text-xs absolute left-1/2 -bottom-7 -translate-x-1/2 bg-black text-white px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition-opacity duration-300 z-10'>{user?.displayName}</span>
                         </div>
                     }
                     {/* <img className='w-8 h-8 rounded-4xl' src={user?.photoURL} alt="user" /> */}

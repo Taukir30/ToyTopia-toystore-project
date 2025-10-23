@@ -1,6 +1,6 @@
 import React, { use, useState } from 'react';
 import { FcGoogle } from 'react-icons/fc';
-import { Link } from 'react-router';
+import { Link, useLocation, useNavigate } from 'react-router';
 import { AuthContext } from '../provider/AuthContext';
 import { IoEyeOutline } from 'react-icons/io5';
 import { LuEyeClosed } from 'react-icons/lu';
@@ -10,8 +10,12 @@ const Login = () => {
 
     const [passToggle, setPassToggle] = useState(false);
 
-
     const { logInUser } = use(AuthContext);
+
+    const location = useLocation();
+    // console.log(location)
+
+    const navigate = useNavigate();
 
     //password toggle function
     const handleToggle = (e) => {
@@ -30,7 +34,9 @@ const Login = () => {
         logInUser(email, password)
             .then( result => {
                 // console.log(result.user);
-                toast('Log In Successful !')
+                toast(`${result.user.displayName}, Log In Successful !`);
+                form.reset();
+                navigate(`${location.state? location.state : "/"}`);
             })
             .catch( error => {
                 toast.error(error.message);
