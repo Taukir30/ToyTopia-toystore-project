@@ -31,13 +31,7 @@ export const router = createBrowserRouter([
                 element: <Details></Details>,
                 loader: () => fetch('../data.json'),
                 hydrateFallbackElement: <Loading></Loading>
-            }
-        ]
-    },
-    {
-        path: '/auth',
-        Component: AuthLayout,
-        children: [
+            },
             {
                 path: '/auth/login',
                 Component: Login
@@ -48,6 +42,20 @@ export const router = createBrowserRouter([
             }
         ]
     },
+    // {
+    //     path: '/auth',
+    //     Component: AuthLayout,
+    //     children: [
+    //         {
+    //             path: '/auth/login',
+    //             Component: Login
+    //         },
+    //         {
+    //             path: '/auth/register',
+    //             Component: Register
+    //         }
+    //     ]
+    // },
     {
         path: '/*',
         element: <ErrorPage></ErrorPage>
