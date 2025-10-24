@@ -23,27 +23,48 @@ const Slider = () => {
                     className="shadow-md"
                 >
                     <SwiperSlide>
-                        <img
+                        {/* <img
                             src={puzzle}
                             alt="Toy 1"
                             className="w-full h-100 object-cover "
-                        />
+                        /> */}
+                        <div className='w-full h-120 bg-cover bg-center flex item-center' style={{ backgroundImage: `url(${puzzle})` }}>
+                            <div className='bg-black/70 rounded p-10 w-[500px] flex items-center'>
+                                <h2 className='text-4xl/relaxed tracking-widest font-bold text-[#ffffff]'>
+                                    Puzzle Helps Brain Development.
+                                </h2>
+                            </div>
+                        </div>
                     </SwiperSlide>
 
                     <SwiperSlide>
-                        <img
+                        {/* <img
                             src={friends}
                             alt="Toy 2"
                             className="w-full h-100 object-cover "
-                        />
+                        /> */}
+                        <div className='w-full h-120 bg-cover bg-center flex item-center' style={{ backgroundImage: `url(${friends})` }}>
+                            <div className='bg-black/70 rounded p-10 w-[500px] flex items-center'>
+                                <h2 className='text-4xl/relaxed tracking-widest font-bold text-[#ffffff]'>
+                                    Toys Are Their Friends.
+                                </h2>
+                            </div>
+                        </div>
                     </SwiperSlide>
 
                     <SwiperSlide>
-                        <img
+                        {/* <img
                             src={train}
                             alt="Toy 3"
                             className="w-full h-100 object-cover "
-                        />
+                        /> */}
+                        <div className='w-full h-120 bg-cover bg-center flex item-center' style={{ backgroundImage: `url(${train})` }}>
+                            <div className='bg-black/70 rounded p-10 w-[500px] flex items-center'>
+                                <h2 className='text-4xl/relaxed tracking-widest font-bold text-[#ffffff]'>
+                                    Let Them Live Their Own World.
+                                </h2>
+                            </div>
+                        </div>
                     </SwiperSlide>
                 </Swiper>
             </div>
