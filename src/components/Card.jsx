@@ -7,7 +7,7 @@ const Card = ({ popularToy }) => {
     console.log(popularToy)
     return (
         <div>
-            <div className="card  shadow-sm" >
+            <div className="card border border-gray-300 shadow-sm" >
                 <div className='p-3'>
                     <div className='w-full h-[200px] bg-cover rounded-md p-1' style={{ backgroundImage: `url(${popularToy.pictureURL})` }}>
                         {

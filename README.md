@@ -28,3 +28,7 @@
     DaisyUI,
     React Head, 
     React Toastify.
+
+## login info
+    email: ataukir30@gmail.com
+    password: aTaukir
