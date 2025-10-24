@@ -1,6 +1,6 @@
 import React, { use, useState } from 'react';
 import { FcGoogle } from 'react-icons/fc';
-import { Link, useLocation, useNavigate } from 'react-router';
+import { Link, useLocation, useNavigate, useOutletContext } from 'react-router';
 import { AuthContext } from '../provider/AuthContext';
 import { IoEyeOutline } from 'react-icons/io5';
 import { LuEyeClosed } from 'react-icons/lu';
@@ -13,8 +13,10 @@ const Login = () => {
 
     const { logInUser } = use(AuthContext);
 
+    const {email, setEmail} = useOutletContext();
+    console.log(email)
+
     const location = useLocation();
-    // console.log(location)
 
     const navigate = useNavigate();
 
@@ -59,7 +61,7 @@ const Login = () => {
                             <fieldset className="fieldset">
                                 {/* email */}
                                 <label className="label">Email</label>
-                                <input type="email" name='email' required className="input" placeholder="Email" />
+                                <input onChange={(e)=>setEmail(e.target.value)} value={email} type="email" name='email' required className="input" placeholder="Email" />
                                 {/* password */}
                                 <div className='relative'>
                                     <label className="label">Password</label>
@@ -68,7 +70,7 @@ const Login = () => {
                                     <button onClick={handleToggle} className='absolute top-8 right-3'>{passToggle ? <IoEyeOutline size={15} /> : <LuEyeClosed />}</button>
                                 </div>
 
-                                <div><a className="link link-hover">Forgot password?</a></div>
+                                <div><Link to='/auth/resetPassword' className="link link-hover">Forgot password?</Link></div>
 
                                 <button className="btn btn-neutral mt-4">Log In</button>
                             </fieldset>

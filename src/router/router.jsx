@@ -9,6 +9,8 @@ import Details from "../pages/Details";
 import AllProducts from "../pages/AllProducts";
 import ErrorPage from "../pages/ErrorPage";
 import PrivateRoute from "../components/PrivateRoute";
+import ForgotPass from "../pages/ForgotPass";
+import MyProfile from "../pages/MyProfile";
 
 export const router = createBrowserRouter([
     {
@@ -36,12 +38,22 @@ export const router = createBrowserRouter([
                 hydrateFallbackElement: <Loading></Loading>
             },
             {
+                path: '/profile',
+                element: <PrivateRoute>
+                            <MyProfile></MyProfile>
+                        </PrivateRoute>
+            },
+            {
                 path: '/auth/login',
                 Component: Login
             },
             {
                 path: '/auth/register',
                 Component: Register
+            },
+            {
+                path: '/auth/resetPassword',
+                Component: ForgotPass
             }
         ]
     },

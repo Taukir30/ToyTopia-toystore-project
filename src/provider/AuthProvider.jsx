@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { AuthContext } from './AuthContext';
-import { createUserWithEmailAndPassword, onAuthStateChanged, signInWithEmailAndPassword, signOut, updateProfile } from 'firebase/auth';
+import { createUserWithEmailAndPassword, onAuthStateChanged, sendPasswordResetEmail, signInWithEmailAndPassword, signOut, updateProfile } from 'firebase/auth';
 import { auth } from '../firebase/firebase.init';
 
 const AuthProvider = ({children}) => {
@@ -31,6 +31,11 @@ const AuthProvider = ({children}) => {
         return signOut( auth );
     }
 
+    //password reset email function
+    const resetUserPassword = (email) => {
+        return sendPasswordResetEmail( auth, email );
+    }
+
     //user observer
     useEffect( ()=>{
         //mount
@@ -50,6 +55,7 @@ const AuthProvider = ({children}) => {
         updateUser,
         logInUser,
         logOut,
+        resetUserPassword,
         loading,
         setLoading,
     }

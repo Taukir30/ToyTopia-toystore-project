@@ -9,7 +9,7 @@ import Loading from './Loading';
 const Navbar = () => {
 
     const { user, logOut, loading } = use(AuthContext);
-    console.log(user);
+    // console.log(user);
 
     const handleLogOut = () => {
         logOut();
@@ -18,8 +18,8 @@ const Navbar = () => {
 
     const navItems = <>
         <li><NavLink to='/'>Home</NavLink></li>
-        <li><NavLink to='/profile'>My Profile</NavLink></li>
         <li><NavLink to='/allproducts'>All Products</NavLink></li>
+        <li><NavLink to='/profile'>My Profile</NavLink></li>
     </>
 
     if(loading) {
@@ -41,7 +41,7 @@ const Navbar = () => {
                     <Link to='/' className=""><img className='w-20 md:w-25' src={navLogo} alt="" /></Link>
                 </div>
                 <div className="navbar-center hidden lg:flex">
-                    <ul className="menu menu-horizontal px-1">
+                    <ul className="menu menu-horizontal px-1 gap-1">
                         {navItems}
                     </ul>
                 </div>
