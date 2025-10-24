@@ -2,6 +2,7 @@ import React from 'react';
 import navLogo from '../assets/logo.png'
 import { FaSquareFacebook, FaSquarePinterest, FaSquareXTwitter } from 'react-icons/fa6';
 import { FaYoutubeSquare } from 'react-icons/fa';
+import { Link } from 'react-router';
 
 
 const Footer = () => {
@@ -22,16 +23,16 @@ const Footer = () => {
                             wide range of toys for kids.
                         </p>
                         <div className="flex space-x-3 mt-5">
-                            <a href="#" className="bg-red-600 text-white p-2 rounded">
+                            <a  className="bg-red-600 text-white p-2 rounded">
                                 <FaSquareFacebook />
                             </a>
-                            <a href="#" className="bg-blue-500 text-white p-2 rounded">
+                            <a  className="bg-blue-500 text-white p-2 rounded">
                                 <FaSquareXTwitter />
                             </a>
-                            <a href="#" className="bg-pink-600 text-white p-2 rounded">
+                            <a  className="bg-pink-600 text-white p-2 rounded">
                                 <FaSquarePinterest />
                             </a>
-                            <a href="#" className="bg-red-500 text-white p-2 rounded">
+                            <a  className="bg-red-500 text-white p-2 rounded">
                                 <FaYoutubeSquare />
                             </a>
                         </div>
@@ -41,18 +42,23 @@ const Footer = () => {
                         <h3 className="text-lg font-semibold mb-4">Shop</h3>
                         <ul className="space-y-2 text-sm">
                             <li>
-                                <a href="#" className="hover:text-blue-600">
-                                    Cart
+                                <a  className="hover:text-blue-600">
+                                    Home
                                 </a>
                             </li>
                             <li>
-                                <a href="#" className="hover:text-blue-600">
-                                    Checkout
+                                <a  className="hover:text-blue-600">
+                                    All Products
                                 </a>
                             </li>
                             <li>
-                                <a href="#" className="hover:text-blue-600">
-                                    Track Order
+                                <a  className="hover:text-blue-600">
+                                    My Profile
+                                </a>
+                            </li>
+                            <li>
+                                <a  className="hover:text-blue-600">
+                                    My Toys
                                 </a>
                             </li>
                         </ul>
@@ -62,24 +68,24 @@ const Footer = () => {
                         <h3 className="text-lg font-semibold mb-4">Menu</h3>
                         <ul className="space-y-2 text-sm">
                             <li>
-                                <a href="#" className="hover:text-blue-600">
+                                <Link to='/' className="hover:text-blue-600">
                                     Home
-                                </a>
+                                </Link>
                             </li>
                             <li>
-                                <a href="#" className="hover:text-blue-600">
-                                    Contact
-                                </a>
+                                <Link to='/allproducts' className="hover:text-blue-600">
+                                    All Products
+                                </Link>
                             </li>
                             <li>
-                                <a href="#" className="hover:text-blue-600">
-                                    My Account
-                                </a>
+                                <Link to='/profile' className="hover:text-blue-600">
+                                   My Profile
+                                </Link>
                             </li>
                             <li>
-                                <a href="#" className="hover:text-blue-600">
-                                    Blog
-                                </a>
+                                <Link to='/mytoys' className="hover:text-blue-600">
+                                    My Toys
+                                </Link>
                             </li>
                         </ul>
                     </div>
@@ -100,8 +106,8 @@ const Footer = () => {
                     </div>
                 </div>
                 <div className="border-t border-gray-300 mt-10 pt-5 text-center text-sm text-gray-600">
-                    © 2025 Toyshop reserved. All rights. Brand of ET Tech Limited | Designed
-                    &amp; developed by ET Tech Limited
+                    © 2025 ToyTopia reserved. All rights. Brand of TA Tech Limited | Designed
+                    &amp; developed by TA Tech Limited
                 </div>
             </footer>
     );

@@ -20,6 +20,7 @@ const Navbar = () => {
         <li><NavLink to='/'>Home</NavLink></li>
         <li><NavLink to='/allproducts'>All Products</NavLink></li>
         <li><NavLink to='/profile'>My Profile</NavLink></li>
+        <li><NavLink to='/mytoys'>My Toys</NavLink></li>
     </>
 
     if(loading) {

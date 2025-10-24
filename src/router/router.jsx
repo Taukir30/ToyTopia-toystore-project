@@ -11,6 +11,7 @@ import ErrorPage from "../pages/ErrorPage";
 import PrivateRoute from "../components/PrivateRoute";
 import ForgotPass from "../pages/ForgotPass";
 import MyProfile from "../pages/MyProfile";
+import MyToys from "../pages/MyToys";
 
 export const router = createBrowserRouter([
     {
@@ -42,6 +43,14 @@ export const router = createBrowserRouter([
                 element: <PrivateRoute>
                             <MyProfile></MyProfile>
                         </PrivateRoute>
+            },
+            {
+                path: '/mytoys',
+                element: <PrivateRoute>
+                            <MyToys></MyToys>
+                        </PrivateRoute>,
+                loader: () => fetch('../data.json'),
+                hydrateFallbackElement: <Loading></Loading>
             },
             {
                 path: '/auth/login',

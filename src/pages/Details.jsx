@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { Link, useLoaderData, useParams } from 'react-router';
+import { Link, useLoaderData, useOutletContext, useParams } from 'react-router';
 import MyContainer from '../components/MyContainer';
 import noProduct from '../assets/toyNotFound.jpg'
 import { toast } from 'react-toastify';
@@ -9,10 +9,13 @@ const Details = () => {
 
     const { id } = useParams();
 
+    const {orders, setOrders} = useOutletContext();
+
     const [toyDetails, setToyDetails] = useState(null);
 
     const toys = useLoaderData();
     // console.log(toys)
+    
     useEffect(() => {
 
         const filteredToy = toys.find(toy => toy.toyId == id);
@@ -26,7 +29,9 @@ const Details = () => {
         e.preventDefault()
         const name = e.target.name.value;
         const email = e.target.email.value;
-        console.log(name);
+        setOrders([...orders, toyDetails.toyId ]);
+        console.log(toyDetails.toyId);
+
         toast(`Order Successful! Name: ${name} Email: ${email}`);
     }
 
