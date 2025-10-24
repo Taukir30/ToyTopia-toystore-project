@@ -17,7 +17,7 @@
 }
 
 header ul li a.active{
-  @apply bg-[#E7E7E7] text-black
+  @apply bg-[#F3A26D] border border-[#FF7601] text-black
 }
 
 body, .popins{

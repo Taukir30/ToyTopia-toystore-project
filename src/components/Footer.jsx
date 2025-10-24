@@ -7,18 +7,18 @@ import { Link } from 'react-router';
 
 const Footer = () => {
     return (
-            <footer className="bg-gray-100 py-10 px-5 md:px-20">
+            <footer className="bg-[#9B7EBD] py-10 px-5 md:px-20">
                 <div className="grid grid-cols-1 md:grid-cols-4 gap-10 text-gray-700">
                     {/* Brand Section */}
                     <div>
                         <div className="flex flex-col items-center space-x-2 mb-4">
                             <img src={navLogo} alt="ToyShop Logo" className="w-50"   />
-                            <h2 className="text-2xl font-bold text-[#d82b4b]">
+                            <h2 className="text-2xl font-bold text-[#d82b2b]">
                                 Toy<span className="text-blue-600">Topia</span>
                                 <span className="text-yellow-500">.Com</span>
                             </h2>
                         </div>
-                        <p className="text-sm">
+                        <p className="text-sm text-black">
                             toytopia.com is a popular online toy store in Bangladesh, offering a
                             wide range of toys for kids.
                         </p>
@@ -38,34 +38,34 @@ const Footer = () => {
                         </div>
                     </div>
                     {/* Shop */}
-                    <div>
-                        <h3 className="text-lg font-semibold mb-4">Shop</h3>
+                    <div className='text-black'>
+                        <h3 className="text-lg font-semibold mb-4">Links</h3>
                         <ul className="space-y-2 text-sm">
                             <li>
                                 <a  className="hover:text-blue-600">
-                                    Home
+                                    Terms & Conditions
                                 </a>
                             </li>
                             <li>
                                 <a  className="hover:text-blue-600">
-                                    All Products
+                                    Privacy Policy
                                 </a>
                             </li>
                             <li>
                                 <a  className="hover:text-blue-600">
-                                    My Profile
+                                    Our Blog
                                 </a>
                             </li>
                             <li>
                                 <a  className="hover:text-blue-600">
-                                    My Toys
+                                    Join Us
                                 </a>
                             </li>
                         </ul>
                     </div>
                     {/* Menu */}
-                    <div>
-                        <h3 className="text-lg font-semibold mb-4">Menu</h3>
+                    <div className='text-black'>
+                        <h3 className="text-lg font-semibold mb-4 ">Menu</h3>
                         <ul className="space-y-2 text-sm">
                             <li>
                                 <Link to='/' className="hover:text-blue-600">
@@ -90,22 +90,22 @@ const Footer = () => {
                         </ul>
                     </div>
                     {/* Newsletter */}
-                    <div>
+                    <div className='text-black'>
                         <h3 className="text-lg font-semibold mb-4">Newsletter</h3>
                         <p className="text-sm mb-3">Get informed by joining our newsletter.</p>
                         <form className="flex items-center border border-gray-300 rounded-lg overflow-hidden">
                             <input
                                 type="email"
                                 placeholder="your@email.com"
-                                className="grow p-2 outline-none text-sm"
+                                className="grow p-2 outline-none text-sm w-[100px]"
                             />
-                            <button className="bg-blue-700 text-white px-4 py-2 text-sm hover:bg-blue-800">
+                            <button className="bg-blue-700 text-white w-[90px] px-1 py-2 text-sm hover:bg-blue-800">
                                 SUBSCRIBE
                             </button>
                         </form>
                     </div>
                 </div>
-                <div className="border-t border-gray-300 mt-10 pt-5 text-center text-sm text-gray-600">
+                <div className="border-t border-gray-300 mt-10 pt-5 text-center text-black text-sm">
                     © 2025 ToyTopia reserved. All rights. Brand of TA Tech Limited | Designed
                     &amp; developed by TA Tech Limited
                 </div>
