@@ -31,21 +31,21 @@ const MyProfile = () => {
                         <div className='w-[250px] h-[250px] md:w-[300px] md:h-[300px] bg-cover bg-center rounded-full p-1' style={{ backgroundImage: `url(${user.photoURL})` }}>
 
                         </div>
-                        <div>
-                            <h1 className="text-3xl font-bold my-5 border-b-2">User Details</h1>
-                            <p className='text-gray-600 font-semibold '>
+                        <div className='w-full md:w-auto'>
+                            <h1 className="text-3xl font-bold my-5 border-b-2 w-[250px] sm:w-full overflow-hidden">User Details</h1>
+                            <p className='text-gray-600 font-semibold w-[250px] sm:w-full overflow-hidden'>
                                 Name : <span className='text-[#632EE3]'>{user.displayName}</span>
                             </p>
 
-                            <p className='text-gray-600 font-semibold '>
+                            <p className='text-gray-600 font-semibold w-[250px] sm:w-full overflow-hidden'>
                                 Email : <span className='text-[#632EE3]'>{user.email}</span>
                             </p>
 
-                            <p className='text-gray-600 font-semibold '>
-                                Photo URL : <span className='text-[#632EE3]'>{user.photoURL}</span>
+                            <p className='text-gray-600 font-semibold w-[250px] sm:w-full overflow-hidden'>
+                                Photo URL : <span className='text-[#632EE3] w-full overflow-hidden'>{user.photoURL}</span>
                             </p>
 
-                            <form onSubmit={handleUpdate} className='my-5'>
+                            <form onSubmit={handleUpdate} className='my-5 '>
                                 <fieldset className="fieldset">
                                     <label className="label">Update Name:</label>
                                     <input type="text" name='name' className="input" placeholder="New Name" />

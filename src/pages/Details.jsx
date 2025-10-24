@@ -54,7 +54,7 @@ const Details = () => {
             <MyContainer>
                 <div className="hero py-5 w-[92%] mx-auto">
                     <div className="hero-content flex-col lg:flex-row gap-10 w-full">
-                        <img src={toyDetails.pictureURL} className="max-w-xs rounded-lg shadow-2xl" />
+                        <img src={toyDetails.pictureURL} className="w-[250px] sm:w-auto max-w-xs rounded-lg shadow-2xl" />
                         <div className='w-full'>
                             <div className='flex flex-col gap-5  border-b border-gray-200'>
                                 <h1 className="text-3xl font-bold playFair"> {toyDetails.toyName}</h1>
