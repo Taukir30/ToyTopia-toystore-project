@@ -4,7 +4,7 @@ import { Link } from 'react-router';
 
 const Card = ({ popularToy }) => {
 
-    console.log(popularToy)
+    // console.log(popularToy)
     return (
         <div>
             <div className="card border border-gray-300 shadow-sm" >

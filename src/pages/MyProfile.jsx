@@ -1,12 +1,13 @@
 import React, { use } from 'react';
 import { AuthContext } from '../provider/AuthContext';
 import MyContainer from '../components/MyContainer';
+import { toast } from 'react-toastify';
 
 const MyProfile = () => {
 
     const { user, updateUser } = use(AuthContext);
 
-    console.log(user);
+    // console.log(user);
 
     const handleUpdate = (e) => {
         e.preventDefault();
@@ -18,9 +19,14 @@ const MyProfile = () => {
         if(name) userProfile.displayName = name;
         if(photoUrl) userProfile.photoURL = photoUrl;
 
-        console.log(userProfile)
+        // console.log(userProfile)
 
-        updateUser(user, userProfile).then().catch();
+        updateUser(user, userProfile)
+            .then( ()=>{
+                toast('Profile Updated !');
+                e.target.reset();
+            })
+            .catch();
     }
 
     return (

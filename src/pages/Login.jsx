@@ -11,10 +11,10 @@ const Login = () => {
 
     const [passToggle, setPassToggle] = useState(false);
 
-    const { logInUser } = use(AuthContext);
+    const { logInUser, googleLogin } = use(AuthContext);
 
     const {email, setEmail} = useOutletContext();
-    console.log(email)
+    // console.log(email)
 
     const location = useLocation();
 
@@ -47,6 +47,16 @@ const Login = () => {
             })
     }
 
+    const handleGoogleLogin = (e) => {
+        e.preventDefault();
+        googleLogin()
+            .then( ()=>{
+                toast(`Successfully loged in with google !`);
+                navigate(`${location.state? location.state : "/"}`);
+            })
+            .catch()
+    }
+
     return (
 
         <div className="hero py-5">
@@ -76,7 +86,7 @@ const Login = () => {
                             </fieldset>
                         </form>
                         <span className='text-center'>OR</span>
-                        <button className='btn btn-outline btn-secondary w-full'><FcGoogle size={20} /> Login with Google</button>
+                        <button onClick={handleGoogleLogin} className='btn btn-outline btn-secondary w-full'><FcGoogle size={20} /> Login with Google</button>
                         <div className='flex'><p>New to our site? <Link to='/auth/register' className="text-red-600 hover:cursor-pointer">Register</Link></p> </div>
                     </div>
                 </div>

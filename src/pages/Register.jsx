@@ -9,7 +9,7 @@ import { Title } from 'react-head';
 
 const Register = () => {
 
-    const { createUser, setUser, updateUser } = use(AuthContext);
+    const { createUser, setUser, updateUser, googleLogin } = use(AuthContext);
 
     const [passToggle, setPassToggle] = useState(false);
     const [error, setError] = useState('');
@@ -49,7 +49,7 @@ const Register = () => {
                 toast('Registered Successfully !');
 
                 //update username and photo
-                const userProfile = {displayName:name, photoURL:photoUrl};
+                const userProfile = { displayName: name, photoURL: photoUrl };
 
                 updateUser(result.user, userProfile).then().catch();
 
@@ -59,6 +59,16 @@ const Register = () => {
                 console.log(error);
                 toast(error);
             })
+    }
+
+    const handleGoogleLogin = (e) => {
+        e.preventDefault();
+        googleLogin()
+            .then(() => {
+                toast(`Successfully loged in with google !`);
+                navigate("/");
+            })
+            .catch()
     }
 
     return (
@@ -86,7 +96,7 @@ const Register = () => {
                                     <label className="label">Password</label>
                                     <input type={passToggle ? "text" : "password"} required name='password' className="input" placeholder="Password" />
                                     {/* toggle button */}
-                                    <button onClick={handleToggle} className='absolute top-8 right-6'>{passToggle ? <IoEyeOutline size={15} /> : <LuEyeClosed />}</button>      
+                                    <button onClick={handleToggle} className='absolute top-8 right-6'>{passToggle ? <IoEyeOutline size={15} /> : <LuEyeClosed />}</button>
                                 </div>
 
                                 <button className="btn btn-neutral mt-4">Register</button>
@@ -95,12 +105,12 @@ const Register = () => {
 
                         {/* showing password waring on dom */}
                         {
-                            error && <p className='text-red-500'>{error}</p>            
+                            error && <p className='text-red-500'>{error}</p>
                         }
                         <span className='text-center'>OR</span>
 
                         {/* google button */}
-                        <button className='btn btn-outline btn-secondary w-full'><FcGoogle size={20} /> Login with Google</button>
+                        <button onClick={handleGoogleLogin} className='btn btn-outline btn-secondary w-full'><FcGoogle size={20} /> Login with Google</button>
                         <div className='flex'><p>Already have an account? <Link to='/auth/login' className="text-red-600 hover:cursor-pointer">Login</Link></p> </div>
                     </div>
                 </div>
