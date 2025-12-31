@@ -3,8 +3,7 @@
 ## Purpose:
     A vibrant and playful online marketplace for kids' toys, encouraging families to discover and support local toy sellers.. Users can log in, browse toys, view detailed info, and order toys.
 
-## Live URL: 
-    https://toytopia-a9-project.netlify.app/
+## Live URL: https://toytopia-a9-project.netlify.app
 
 ## Key Features:
     Slider, 
